@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -44,6 +44,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`7e0af58`](https://github.com/stdlib-js/stdlib/commit/7e0af585e61692ec8e8f6da8d3da3edd2cf7e92c) - **docs:** clean-up [(#16642)](https://github.com/stdlib-js/stdlib/pull/16642) _(by Philipp Burckhardt)_
 -   [`810e5f5`](https://github.com/stdlib-js/stdlib/commit/810e5f59051741b68f46e640f7db56103283f067) - **fix:** avoid integer overflow [(#14972)](https://github.com/stdlib-js/stdlib/pull/14972) _(by Philipp Burckhardt)_
 -   [`a7ff788`](https://github.com/stdlib-js/stdlib/commit/a7ff7889215794799bce26b969a8a10e661a3427) - **feat:** add C implementation for `stats/base/dists/hypergeometric/quantile` [(#10904)](https://github.com/stdlib-js/stdlib/pull/10904) _(by Vishal.., stdlib-bot, Philipp Burckhardt)_
 -   [`77a562a`](https://github.com/stdlib-js/stdlib/commit/77a562af730f04df4f25308c21fca66cb994b65a) - **bench:** refactor to use string interpolation in `stats/base/dists/hypergeometric` [(#10390)](https://github.com/stdlib-js/stdlib/pull/10390) _(by Vishal Gaikwad)_

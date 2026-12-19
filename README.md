@@ -374,7 +374,7 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 [esm-readme]: https://github.com/stdlib-js/stats-base-dists-hypergeometric-quantile/blob/esm/README.md
 [branches-url]: https://github.com/stdlib-js/stats-base-dists-hypergeometric-quantile/blob/main/branches.md
 
-[hypergeometric-distribution]: https://en.wikipedia.org/wiki/hypergeometric_distribution
+[hypergeometric-distribution]: https://en.wikipedia.org/wiki/Hypergeometric_distribution
 
 [quantile-function]: https://en.wikipedia.org/wiki/Quantile_function
 
